@@ -4,7 +4,7 @@ Log, assign, and track application, database, and server incidents against
 response/resolution **SLA targets**, with JWT authentication, role-based
 access, work notes, and a full audit trail.
 
-**Live demo:** https://it-service-desk.vercel.app
+**Live demo:** https://it-service-desk-ten.vercel.app
 **Demo login:** `admin@servicedesk.demo` / `Demo123!` (pre-filled on the sign-in screen)
 
 ## Stack
