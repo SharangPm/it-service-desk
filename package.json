@@ -1,0 +1,1 @@
+{"description":"IT Service Desk & Incident Tracking System — ASP.NET Core Web API, SQL Server, React + TypeScript, SLA tracking, JWT role-based access.","engines":{"node":">=18"},"name":"it-service-desk","private":true,"scripts":{"build":"npm run build --prefix client","dev":"npm run dev --prefix client","test":"node --test tests/*.test.js"},"type":"module","version":"1.0.0"}
